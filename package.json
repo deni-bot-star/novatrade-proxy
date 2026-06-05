@@ -1,0 +1,14 @@
+{
+  "name": "novatrade-render-proxy",
+  "version": "1.0.0",
+  "description": "CORS proxy for NovaTrade — Tradegate, Frankfurter, Yahoo Finance",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
